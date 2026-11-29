@@ -1,0 +1,58 @@
+
+name: Ejecucion de pruebas automatizadas
+
+# Ejecutar las pruebas cuando se suban cambios
+# o se realice una solicitud de integracion
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Descargamos el codigo del repositorio
+      - name: Obtener codigo
+        uses: actions/checkout@v4
+
+      # Configuramos Python
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # Instalamos Chrome para las pruebas de Selenium
+      - name: Instalar Chrome
+        uses: browser-actions/setup-chrome@v1
+
+      # Instalamos las dependencias del proyecto
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      # Creamos las carpetas para los reportes y capturas
+      - name: Preparar carpetas
+        run: |
+          mkdir -p reports/screens
+          mkdir -p logs
+
+      # Ejecutamos todas las pruebas
+      - name: Ejecutar pruebas
+        env:
+          CI: "true"
+        run: python -m pytest
+
+      # Guardamos el reporte y las capturas como artefactos
+      - name: Guardar reportes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-de-pruebas
+          path: |
+            reports/reporte.html
+            reports/screens/
+            logs/suite.log
+          if-no-files-found: warn

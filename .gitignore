@@ -1,0 +1,28 @@
+
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Reportes generados durante las pruebas
+reports/reporte.html
+reports/screens/
+
+# Archivos de logs generados
+*.log
+
+# Archivos de cobertura
+.coverage
+htmlcov/
+
+# Configuración local de Visual Studio Code
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

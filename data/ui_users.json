@@ -1,0 +1,21 @@
+{
+    "login_cases": [
+        {
+            "id": "login_exitoso",
+            "username": "standard_user",
+            "password": "secret_sauce",
+            "expected_result": "success"
+        },
+        {
+            "id": "login_credenciales_invalidas",
+            "username": "usuario_invalido",
+            "password": "clave_incorrecta",
+            "expected_result": "error",
+            "expected_message": "Epic sadface: Username and password do not match any user in this service"
+        }
+    ],
+    "valid_user": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    }
+}

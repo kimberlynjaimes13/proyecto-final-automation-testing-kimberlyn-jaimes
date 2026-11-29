@@ -1,0 +1,24 @@
+{
+    "base_url": "https://jsonplaceholder.typicode.com",
+    "get_user": {
+        "id": 1,
+        "expected_name": "Leanne Graham",
+        "expected_username": "Bret",
+        "required_fields": [
+            "email",
+            "address",
+            "phone"
+        ]
+    },
+    "post_user": {
+        "name": "Kimberlyn Jaimes",
+        "username": "kimberlyn",
+        "email": "kimberlyn@example.com"
+    },
+    "delete_user": {
+        "id": 1
+    },
+    "get_nonexistent_user": {
+        "id": 9999
+    }
+}

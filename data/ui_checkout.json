@@ -1,0 +1,16 @@
+{
+    "customer_information": {
+        "first_name": "Kimberlyn",
+        "last_name": "Jaimes",
+        "postal_code": "1000"
+    },
+    "expected_values": {
+        "checkout_error_without_first_name": "Error: First Name is required",
+        "checkout_overview_url": "checkout-step-two.html",
+        "checkout_complete_url": "checkout-complete.html",
+        "subtotal": "$29.99",
+        "tax": "$2.40",
+        "total": "$32.39",
+        "confirmation_message": "Thank you for your order!"
+    }
+}

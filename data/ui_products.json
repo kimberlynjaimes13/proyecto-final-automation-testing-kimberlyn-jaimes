@@ -1,0 +1,12 @@
+{
+    "products": {
+        "backpack": {
+            "id": "sauce-labs-backpack",
+            "name": "Sauce Labs Backpack"
+        }
+    },
+    "catalog": {
+        "expected_title": "Products",
+        "minimum_products": 1
+    }
+}
