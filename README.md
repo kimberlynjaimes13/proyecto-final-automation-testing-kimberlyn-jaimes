@@ -155,3 +155,11 @@ El proyecto incluye un workflow de GitHub Actions para ejecutar automáticamente
 El flujo está configurado para ejecutarse ante cambios en el repositorio y solicitudes de integración, además de permitir su ejecución manual.
 
 La ejecución en GitHub Actions permite comprobar el funcionamiento de las pruebas en un entorno de integración continua.
+## 10. Evidencias de ejecución
+
+Se incluye una copia del reporte HTML correspondiente a una ejecución exitosa de GitHub Actions.
+
+El reporte permite consultar los resultados de las pruebas automatizadas ejecutadas.
+
+Ubicación del archivo: evidencias/reporte_ejecucion_GITHUB.html
+La ejecución registrada en GitHub Actions finalizó correctamente con 14 pruebas aprobadas.
